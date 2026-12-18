@@ -1,0 +1,71 @@
+# Diseño y criterios de calidad
+
+## Dirección visual propuesta
+
+Nombre del sitio: **Cuenca Sagrada**.  
+Descriptor propuesto: **Naturaleza y saberes del Otún**.  
+Lema existente en el logotipo: **Medicinas de la Tierra**.
+
+El descriptor es una propuesta; no reemplaza el logotipo ni presupone un cambio de marca.
+
+Composición editorial cálida, fotografías auténticas, aire entre secciones y jerarquía clara. La portada debe explicar la oferta y permitir llegar al catálogo y a WhatsApp con facilidad.
+
+## Paleta provisional
+
+Los códigos son aproximaciones visuales del logotipo. No se han medido píxeles ni aprobado colores finales.
+
+| Función | Color propuesto | HEX orientativo |
+| --- | --- | --- |
+| Principal | Oliva | #3D4C2B |
+| Fondos oscuros | Verde profundo | #26351D |
+| Fondos secundarios y detalles | Salvia | #B8C2A7 |
+| Fondo general | Marfil | #F5F3E8 |
+| Texto principal | Carbón vegetal | #293024 |
+
+Comprobar cada combinación usada para texto, controles, foco y estados. El salvia no se utilizará como texto pequeño sobre marfil sin verificar contraste.
+
+## Tratamiento de los recursos
+
+- Preservar la identidad del logo y su legibilidad.
+- Reservar la caligrafía para la marca; usar tipografía clara para contenido y controles.
+- Usar la textura orgánica en zonas acotadas.
+- Convertir el patrón geométrico en un recurso repetible limpio, conservando su diseño.
+- Mostrar el patrón con intensidad que permita leer cómodamente el contenido.
+- Obtener originales antes de ampliar o reconstruir recursos; no usar una captura como fondo de toda la página.
+- Optimizar fotografías con dimensiones, formatos y variantes apropiados para cada dispositivo.
+- No generar fotos que se presenten como instalaciones, equipo o productos reales del negocio.
+
+## Responsive y accesibilidad
+
+Objetivo: WCAG 2.2 AA en los componentes y recorridos implementados.
+
+- Diseño mobile first y revisión a 360, 390, 768, 1024 y 1440 px, además de anchos intermedios.
+- Sin desplazamiento horizontal ni contenido recortado.
+- Menú, controles y catálogo utilizables con teclado, foco visible y estructura semántica.
+- Contraste mínimo de 4,5:1 para texto normal y 3:1 para texto grande.
+- Textos alternativos apropiados; decoración excluida del árbol de accesibilidad.
+- Respetar reducción de movimiento y ampliación de texto.
+- Botón flotante de WhatsApp con nombre accesible, área táctil suficiente y posición que respete el área segura del móvil.
+- El botón no debe tapar información, navegación ni controles.
+- Revisar Chromium y Safari en iPhone; registrar si solo se realizó emulación.
+
+## Criterios de aceptación de la primera versión
+
+1. El sitio comunica qué es Cuenca Sagrada, su oferta y el origen de sus productos.
+2. Cada producto publicado utiliza información e imágenes confirmadas.
+3. Quiénes somos identifica al equipo con el nivel de detalle aprobado.
+4. Los enlaces de WhatsApp usan el número confirmado y mensajes de consulta correctamente codificados.
+5. La navegación, productos y contacto funcionan en móvil y escritorio.
+6. No hay precios ficticios, testimonios inventados, enlaces muertos ni reservas simuladas.
+7. Tipos, validación de contenido y compilación pasan cuando exista la aplicación.
+8. Se comprueban menú móvil, navegación, consulta por producto y accesibilidad de los controles.
+9. Se revisan metadatos, idioma español, favicon, imagen social y URL canónica una vez definido el dominio.
+10. Se registra evidencia de responsive, accesibilidad y rendimiento antes de publicar.
+
+## Verificación prevista
+
+Las comprobaciones se elegirán según el código implementado. Los recorridos de navegación y WhatsApp justificarán pruebas funcionales; no se crearán pruebas que solo repitan valores de CSS o contenido estático.
+
+La revisión automática de accesibilidad se complementará con teclado y lectura visual. No equivale por sí sola a certificar conformidad completa.
+
+**Estado actual:** documentación de planificación. No se ha implementado una interfaz ni se han ejecutado pruebas de aplicación, Lighthouse o validaciones de responsive.

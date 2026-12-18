@@ -1,0 +1,24 @@
+# Dependencias y salida de construcción
+node_modules/
+dist/
+.astro/
+coverage/
+playwright-report/
+test-results/
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Material privado, originales y archivos temporales
+private-content/
+originals/
+.scratch*/
+tmp/
+CUENCA SAGRADA CATALOGO.pdf
+*.log
+.DS_Store
+Thumbs.db
