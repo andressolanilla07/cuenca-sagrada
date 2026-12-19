@@ -4,11 +4,19 @@
 
 Leer README.md y docs/ antes de cambiar el proyecto.
 
-El usuario confirmó un portafolio responsive con productos, origen, quiénes somos y contacto por WhatsApp. Ha pedido esperar más datos antes de desarrollar el sitio.
+El usuario confirmó un portafolio responsive con productos, origen, quiénes somos y contacto por WhatsApp. Juanita eligió la opción 2, Botánica contemporánea.
 
-No iniciar scaffolding, dependencias, diseño definitivo ni publicación hasta recibir la continuación del usuario.
+El usuario autorizó continuar con el material disponible el 18 de diciembre de 2026. Instagram oficial: https://www.instagram.com/cuenca_sagrada_lab/. La marca sigue siendo Cuenca Sagrada; «lab» pertenece al identificador de Instagram.
+
+Andrés autorizó el 19 de diciembre de 2026 habilitar un enlace público de revisión mediante GitHub Pages. El despliegue se realiza desde main tras las verificaciones, con las cinco rutas y sus recursos bajo /cuenca-sagrada/. El dominio definitivo, la indexación y las integraciones adicionales siguen pendientes. Mantener noindex en esta vista de revisión. Leer docs/despliegue.md.
+
+El usuario pidió separar el sitio en cinco páginas independientes. Conservar Inicio, Nuestra esencia, Productos, Nuestro origen y Contacto como rutas propias; no volver a concentrar su contenido completo en la portada. El diseño de Botánica contemporánea se mantiene.
+
+El 19 de diciembre de 2026, después de conocer el carácter público del repositorio y la autorización que faltaba, Andrés indicó subir la versión actual a GitHub. Esta autorización comprende el código, la documentación y los recursos web existentes, incluidas las dos fotografías de Juanita incorporadas al sitio. Después solicitó activar el enlace público para revisar el website. La fotografía de trabajo con tabaco y el catálogo original siguen fuera del repositorio; no activar la indexación ni otras integraciones por esta autorización.
 
 ## Al reanudar la implementación
+
+El 19 de diciembre de 2026 se implementó localmente el refinamiento visual solicitado por Andrés. Leer `docs/opencode-refinamiento-visual.md`, `docs/diseno-y-calidad.md` y `docs/verificacion.md` para conocer el alcance, las decisiones y los límites verificados. La arquitectura y las cinco páginas independientes se conservan.
 
 - Inspeccionar el repositorio y las instrucciones vigentes.
 - Respetar la arquitectura existente y realizar cambios acotados.

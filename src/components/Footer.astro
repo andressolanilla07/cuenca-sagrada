@@ -1,0 +1,23 @@
+---
+import { site } from '../content/site.ts';
+import { assetUrl, whatsappUrl } from '../lib/links.ts';
+import Icon from './Icon.astro';
+---
+<footer class="site-footer">
+  <div class="container footer-main">
+    <a href={assetUrl('/', import.meta.env.BASE_URL)} class="footer-brand">{site.name}<span>{site.tagline}</span></a>
+    <p>Botánica, territorio y saberes.<br />Desde la cuenca del Otún.</p>
+    <div class="footer-social">
+      <a href={site.instagram.url} target="_blank" rel="noopener noreferrer"><Icon name="instagram" size={19} /> Instagram</a>
+      <a href={whatsappUrl(site.whatsapp)} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={19} /> WhatsApp</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>{site.place} · {site.location}, Colombia</span>
+    <span>Conexiones que nacen en la tierra.</span>
+  </div>
+</footer>
+<a class="whatsapp-float" href={whatsappUrl(site.whatsapp)} target="_blank" rel="noopener noreferrer" aria-label="Conversar con Cuenca Sagrada por WhatsApp">
+  <Icon name="whatsapp" size={29} />
+  <span class="whatsapp-label">Conversemos</span>
+</a>

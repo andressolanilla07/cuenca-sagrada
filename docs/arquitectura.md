@@ -2,7 +2,7 @@
 
 ## Decisión: sitio estático con Astro y TypeScript
 
-Estado: **recomendación para el alcance confirmado**, pendiente del inicio de implementación.
+Estado: **implementada para la primera vista previa**. Juanita eligió la opción 2 y el usuario autorizó avanzar con el material disponible.
 
 El sitio es principalmente informativo: marca, historia, pocas referencias de producto y salida a WhatsApp. Astro permite generar HTML y CSS y añadir JavaScript solo donde la interacción lo requiera.
 
@@ -18,19 +18,28 @@ No se necesita React, un servidor propio o una base de datos para mostrar este p
 
 ## Separación de responsabilidades
 
-Estructura propuesta; estos directorios de aplicación todavía no están creados:
+Estructura de la primera versión:
 
 - `src/pages/`: páginas y metadatos.
 - `src/layouts/`: estructura común, navegación y pie.
 - `src/components/`: tarjetas, secciones, botones y componentes accesibles.
-- `src/content/`: productos y contenido editorial con esquema validado.
+- `src/content/`: catálogo tipado y configuración comercial compartida, comprobados en construcción y pruebas.
 - `src/lib/`: configuración pública y construcción segura de enlaces.
 - `src/styles/`: variables de color, tipografía, espaciado y estilos generales.
-- `src/assets/`: fotografías y recursos optimizados por el proceso de construcción.
-- `public/`: favicon y archivos que se deban servir directamente.
+- `public/media/`: fotografías e ilustraciones seleccionadas del material recibido, optimizadas a WebP.
+- `public/scripts/`: interacción progresiva del menú, servida como un archivo externo.
+- `public/`: robots de vista previa y cabeceras para alojamientos compatibles.
 - `docs/`: decisiones, guía editorial, mantenimiento y publicación.
 
 Los datos de producto no se duplicarán entre tarjetas y futuras fichas. El contacto y las redes se definirán en una configuración compartida.
+
+## Navegación multipágina
+
+Cada entrada del menú corresponde a una ruta estática de Astro: /, /nuestra-esencia/, /productos/, /nuestro-origen/ y /contacto/.
+
+BaseLayout centraliza cabecera, contenido principal, patrón y pie para las cinco páginas. Cada ruta tiene un único h1, título y descripción propios, y declara su enlace activo con aria-current="page" desde el HTML construido. El script móvil solo gestiona apertura, cierre y teclado; la navegación funciona con enlaces normales, incluso sin JavaScript.
+
+La portada no contiene el catálogo completo, la presentación de Juanita ni la sección de origen. Esos contenidos están en sus páginas respectivas. No se añade un enrutador cliente ni una SPA para esta separación.
 
 ## Modelo mínimo de producto
 
@@ -57,9 +66,9 @@ No se integrará la API de WhatsApp ni se almacenarán mensajes de clientes.
 
 ## Publicación y evolución
 
-GitHub almacena código y documentación; el alojamiento del sitio se elegirá por separado. No hay despliegue configurado.
+GitHub almacena código y documentación. Andrés autorizó un enlace público de revisión con GitHub Pages; la configuración y el flujo de publicación están descritos en [despliegue.md](despliegue.md). La construcción para ese alojamiento utiliza la base /cuenca-sagrada/ sin cambiar las rutas lógicas ni el desarrollo local habitual.
 
-El sitio estático podrá alojarse en un proveedor compatible con la salida generada. Al elegirlo se revisarán dominio, condiciones comerciales, límites, seguridad y mantenimiento.
+El sitio estático podrá alojarse en un proveedor compatible con la salida generada. Al elegirlo se revisarán dominio, condiciones comerciales, límites, seguridad y mantenimiento. Por ahora se conserva fuera de indexación; no se declara el dominio provisional como URL canónica.
 
 ## Referencias técnicas
 
@@ -69,4 +78,4 @@ Consultadas durante la planificación:
 - [TypeScript en Astro](https://docs.astro.build/en/guides/typescript/)
 - [Configuración de Astro](https://docs.astro.build/en/reference/configuration-reference/)
 
-Al crear el proyecto se verificarán las versiones estables y los requisitos actuales; este documento no fija una versión sin instalación y comprobación.
+Versiones instaladas: Astro 7.5.2, TypeScript 6.0.3 y @astrojs/check 0.9.12. TypeScript 7 no satisface los pares declarados por @astrojs/check, por lo que se utiliza la versión 6 compatible. El lockfile conserva las dependencias exactas. Consultar docs/recursos.md para el override de seguridad transitorio.

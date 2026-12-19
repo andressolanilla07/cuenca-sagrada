@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { pageSeo } from '../content/seo.ts';
+import Icon from '../components/Icon.astro';
+import { site } from '../content/site.ts';
+import { whatsappUrl } from '../lib/links.ts';
+const seo = pageSeo['/contacto/'];
+---
+<BaseLayout {...seo}>
+<section class="contact-section" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div><p class="eyebrow light">Conversemos</p><h1 class="page-title" id="contact-title">Cada encuentro<br />es un <em>nuevo comienzo.</em></h1><p>¿Quieres conocer un producto o saber más de Cuenca Sagrada? Nos encantará conversar contigo.</p></div>
+        <div class="contact-options">
+          <a class="contact-row" href={whatsappUrl(site.whatsapp)} target="_blank" rel="noopener noreferrer"><span class="contact-icon"><Icon name="whatsapp" size={27} /></span><span><span class="contact-label">Escríbenos por WhatsApp</span><strong>{site.whatsappDisplay}</strong></span><Icon name="arrow" size={23} /></a>
+          <a class="contact-row" href={site.instagram.url} target="_blank" rel="noopener noreferrer"><span class="contact-icon"><Icon name="instagram" size={25} /></span><span><span class="contact-label">Síguenos en Instagram</span><strong>{site.instagram.label}</strong></span><Icon name="arrow" size={23} /></a>
+          <p class="contact-place"><Icon name="pin" size={18} /> {site.place} · {site.location}</p>
+        </div>
+      </div>
+    </section>
+</BaseLayout>

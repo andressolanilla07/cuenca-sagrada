@@ -1,0 +1,23 @@
+---
+import Icon from './Icon.astro';
+import { navigation, site } from '../content/site.ts';
+import { assetUrl } from '../lib/links.ts';
+const asset = (path: string) => assetUrl(path, import.meta.env.BASE_URL);
+const normalize = (path: string) => path.replace(/\/+$/, '') || '/';
+const activeHref = navigation.find(({ href }) => normalize(asset(href)) === normalize(Astro.url.pathname))?.href;
+---
+<header class="site-header" data-header>
+  <div class="header-inner container">
+    <a class="brand" href={asset('/')} aria-label="Cuenca Sagrada, ir al inicio">
+      <img class="brand-image" src={asset('media/marca.webp')} alt="" width="46" height="50" />
+      <span class="brand-copy"><span class="brand-name">{site.name}</span><span class="brand-tagline">{site.tagline}</span></span>
+    </a>
+    <button class="menu-toggle" type="button" data-menu-toggle aria-controls="main-navigation" aria-expanded="false" aria-label="Abrir menú" hidden>
+      <span class="menu-open-icon"><Icon name="menu" size={24} /></span>
+      <span class="menu-close-icon"><Icon name="close" size={24} /></span>
+    </button>
+    <nav id="main-navigation" class="site-nav" aria-label="Navegación principal">
+      {navigation.map(({ href, label }) => <a href={asset(href)} aria-current={href === activeHref ? 'page' : undefined}>{label}</a>)}
+    </nav>
+  </div>
+</header>
