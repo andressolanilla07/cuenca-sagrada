@@ -4,7 +4,7 @@
 
 Catálogo «CUENCA SAGRADA CATALOGO.pdf», de 17 páginas, y una imagen del logotipo. Son material de referencia; su recepción no confirma la vigencia de precios, oferta, contactos ni afirmaciones.
 
-Se revisó el contenido textual de las 17 páginas. La revisión visual detallada, la extracción de fotografías y el muestreo exacto de colores quedan pendientes.
+Se revisó el contenido textual de las 17 páginas y se extrajeron las fotografías y las ilustraciones usadas en la primera versión. La paleta se mantiene como decisión visual del boceto elegido; no se presenta como un muestreo exacto de marca.
 
 ## Identidad que aporta el catálogo
 
@@ -27,8 +27,8 @@ El catálogo también menciona talleres. No contiene información suficiente par
 
 ## Datos existentes que requieren confirmación
 
-- WhatsApp de pedidos consignado en el catálogo: +57 304 680 2530.
-- El identificador de Instagram aparece dividido en dos líneas; solicitar el enlace exacto del perfil.
+- WhatsApp comercial: +57 304 680 2530, consignado en el catálogo y señalado por el usuario como el contacto disponible.
+- Instagram confirmado por el usuario: https://www.instagram.com/cuenca_sagrada_lab/. El sufijo lab forma parte del identificador social, sin renombrar la marca.
 - Hay una lista de precios: confirmar fecha de vigencia y si se mostrarán en la web.
 - La disponibilidad de plantas y mezclas depende de la temporada.
 - No hay información suficiente sobre envíos, entregas, horarios o atención.
@@ -39,7 +39,7 @@ Los datos de cuentas y medios de pago se omiten de esta documentación pública.
 
 1. Nombre y función de las personas detrás de la marca; historia y propósito en sus propias palabras.
 2. Catálogo vigente: productos activos, tamaños, variantes, fotografías y decisión sobre precios.
-3. Número de WhatsApp activo, horario de respuesta y enlaces exactos de redes.
+3. Horario de respuesta y cualquier red adicional. WhatsApp e Instagram ya están disponibles.
 4. Fotografías originales del territorio, cultivos, elaboración, equipo y productos.
 5. Logo original, idealmente vectorial, y recursos separados del patrón y la textura.
 6. Cómo se cultiva, recolecta o elabora cada familia; procedencia verificable de los insumos.

@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { pageSeo } from '../content/seo.ts';
+import Icon from '../components/Icon.astro';
+import { site } from '../content/site.ts';
+import { assetUrl } from '../lib/links.ts';
+const asset = (path: string) => assetUrl(path, import.meta.env.BASE_URL);
+const seo = pageSeo['/nuestro-origen/'];
+---
+<BaseLayout {...seo}>
+<section class="origin section-pad" id="nuestro-origen" aria-labelledby="origin-title">
+      <div class="container origin-grid">
+        <figure class="origin-photo">
+          <img src={asset('media/juanita-cultivo.webp')} alt="Juanita Torres revisando una pieza cubierta de musgo entre árboles y vegetación durante su trabajo de cultivo." width="719" height="903" loading="lazy" decoding="async" />
+          <figcaption><Icon name="leaf" size={18} /><span>Observación y cultivo en el territorio.</span></figcaption>
+        </figure>
+        <div class="origin-copy">
+          <p class="eyebrow">Nuestro origen</p>
+          <h1 class="page-title" id="origin-title">Todo empieza<br /><em>en la tierra.</em></h1>
+          <p class="lead">Desde la finca Sol y Luna, en la cuenca del río Otún.</p>
+          <p>Este es el territorio que da contexto a Cuenca Sagrada: las plantas, el paisaje y los saberes que se encuentran en nuestras elaboraciones.</p>
+          <p>La observación y el cultivo también forman parte de este vínculo con el entorno y sus distintas formas de vida.</p>
+          <p>El proyecto también abre espacios de aprendizaje alrededor de las plantas y sus preparaciones. Escríbenos para conocer las experiencias que se estén realizando.</p>
+          <a class="text-link" href={site.instagram.url} target="_blank" rel="noopener noreferrer"><Icon name="instagram" size={19} /> Conoce nuestro día a día <Icon name="arrow" size={18} /></a>
+        </div>
+      </div>
+    </section>
+</BaseLayout>

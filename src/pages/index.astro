@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { pageSeo } from '../content/seo.ts';
+import Icon from '../components/Icon.astro';
+import { site } from '../content/site.ts';
+import { assetUrl } from '../lib/links.ts';
+const asset = (path: string) => assetUrl(path, import.meta.env.BASE_URL);
+const pageHref = asset;
+const seo = pageSeo['/'];
+---
+<BaseLayout {...seo}>
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-gallery">
+        <div class="hero-gallery-top"><span>De la cuenca del Otún</span><Icon name="leaf" size={23} /></div>
+        <div class="hero-still-life" aria-hidden="true">
+          <img class="still-leaf" src={asset('media/botanica.webp')} alt="" width="751" height="800" fetchpriority="high" />
+          <img class="still-lavender" src={asset('media/lavanda.webp')} alt="" width="385" height="650" />
+          <div class="still-plinth"></div>
+          <img class="still-jar" src={asset('media/jarabe-cantor.webp')} alt="" width="675" height="900" fetchpriority="high" />
+          <img class="still-salts" src={asset('media/sales-cocina.webp')} alt="" width="675" height="900" />
+          <img class="still-aroma" src={asset('media/aroma-montana.webp')} alt="" width="662" height="900" />
+          <img class="still-citrus" src={asset('media/citricos.webp')} alt="" width="500" height="471" />
+        </div>
+        <p class="hero-gallery-caption"><span>Plantas. Elaboraciones. Territorio.</span><span class="tiny-cross">+</span></p>
+      </div>
+      <div class="hero-content">
+        <img class="hero-botanical" src={asset('media/hojas.webp')} alt="" width="558" height="700" aria-hidden="true" />
+        <div class="hero-content-inner">
+          <p class="eyebrow light">Territorio · Botánica · Conocimiento</p>
+          <h1 id="hero-title">Naturaleza y<br />conocimiento,<br /><em>en cada detalle.</em></h1>
+          <p class="hero-description">Productos naturales y elaboraciones botánicas desde La Florida, Pereira, en la cuenca del Otún.</p>
+          <a class="button button-cream" href={pageHref("/productos/")}>Explorar productos <Icon name="arrow" size={21} /></a>
+          <a class="hero-secondary" href={pageHref("/nuestra-esencia/")}>Conoce nuestra esencia <span aria-hidden="true">↗</span></a>
+          <div class="hero-location"><span class="location-line"></span><span>{site.place}<br />{site.location}, Colombia</span></div>
+        </div>
+        <div class="geometric-corner" aria-hidden="true"></div>
+      </div>
+    </section>
+
+<div class="values-strip container" aria-label="El espíritu de Cuenca Sagrada">
+      <div><Icon name="sprout" size={25} /><span>Botánica del territorio</span></div>
+      <span class="values-dot" aria-hidden="true">·</span>
+      <div><Icon name="leaf" size={25} /><span>Elaboraciones con identidad</span></div>
+      <span class="values-dot" aria-hidden="true">·</span>
+      <div><Icon name="sun" size={25} /><span>Saberes que se comparten</span></div>
+    </div>
+</BaseLayout>

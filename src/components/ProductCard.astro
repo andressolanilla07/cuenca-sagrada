@@ -1,0 +1,27 @@
+---
+import type { Product } from '../content/products.ts';
+import { site } from '../content/site.ts';
+import { assetUrl, whatsappUrl } from '../lib/links.ts';
+import Icon from './Icon.astro';
+interface Props { product: Product }
+const { product } = Astro.props;
+const src = assetUrl('media/' + product.image, import.meta.env.BASE_URL);
+---
+<article class:list={['product-card', 'product-' + product.id]} id={'producto-' + product.id}>
+  <div class="product-visual">
+    <span class="product-category">{product.category}</span>
+    <img src={src} alt={product.alt} width={product.imageWidth} height={product.imageHeight} loading="lazy" decoding="async" />
+  </div>
+  <div class="product-copy">
+    <h2>{product.name}</h2>
+    <p class="product-description">{product.description}</p>
+    <p class="product-presentation">{product.presentation}</p>
+    <details class="product-details">
+      <summary>Sobre esta elaboración</summary>
+      <p>{product.ingredients}</p>
+    </details>
+    <a class="product-contact" href={whatsappUrl(site.whatsapp, product.name)} target="_blank" rel="noopener noreferrer" aria-label={'Consultar por WhatsApp sobre ' + product.name}>
+      Consultar por WhatsApp <Icon name="arrow" size={17} />
+    </a>
+  </div>
+</article>

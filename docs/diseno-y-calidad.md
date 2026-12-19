@@ -1,9 +1,11 @@
 # Diseño y criterios de calidad
 
-## Dirección visual propuesta
+## Dirección visual elegida
 
-Nombre del sitio: **Cuenca Sagrada**.  
-Descriptor propuesto: **Naturaleza y saberes del Otún**.  
+Juanita seleccionó la opción 2: Botánica contemporánea. El usuario autorizó implementar la primera versión con el material recibido.
+
+Nombre del sitio: **Cuenca Sagrada**.
+Descriptor propuesto: **Naturaleza y saberes del Otún**.
 Lema existente en el logotipo: **Medicinas de la Tierra**.
 
 El descriptor es una propuesta; no reemplaza el logotipo ni presupone un cambio de marca.
@@ -57,7 +59,7 @@ Objetivo: WCAG 2.2 AA en los componentes y recorridos implementados.
 4. Los enlaces de WhatsApp usan el número confirmado y mensajes de consulta correctamente codificados.
 5. La navegación, productos y contacto funcionan en móvil y escritorio.
 6. No hay precios ficticios, testimonios inventados, enlaces muertos ni reservas simuladas.
-7. Tipos, validación de contenido y compilación pasan cuando exista la aplicación.
+7. Tipos, validación de contenido y compilación de la aplicación pasan mediante los scripts existentes.
 8. Se comprueban menú móvil, navegación, consulta por producto y accesibilidad de los controles.
 9. Se revisan metadatos, idioma español, favicon, imagen social y URL canónica una vez definido el dominio.
 10. Se registra evidencia de responsive, accesibilidad y rendimiento antes de publicar.
@@ -68,4 +70,12 @@ Las comprobaciones se elegirán según el código implementado. Los recorridos d
 
 La revisión automática de accesibilidad se complementará con teclado y lectura visual. No equivale por sí sola a certificar conformidad completa.
 
-**Estado actual:** documentación de planificación. No se ha implementado una interfaz ni se han ejecutado pruebas de aplicación, Lighthouse o validaciones de responsive.
+**Estado actual:** primera interfaz y refinamiento visual implementados localmente. Los resultados concretos se registran en docs/verificacion.md. No atribuir resultados de Lighthouse o Safari que no se hayan obtenido.
+
+## Refinamiento visual solicitado
+
+El 19 de diciembre de 2026 se refinó la interfaz local, conservando la opción 2 y las cinco rutas. Se introdujeron variables para superficies, sombras en capas, bordes, radio y tiempos, sin dependencias nuevas. La portada conserva la composición dividida: un marco y sombra ambiental la separan del fondo; una luz difusa y una base con volumen asientan las fotografías reales de los envases. El verde combina dos luces localizadas de baja intensidad, el recurso botánico original y una línea de latón apagado. No se añadió ninguna animación continua.
+
+Las tarjetas tienen fondos iluminados por familia, una sombra de contacto discreta, una superficie marfil y un tratamiento consistente de borde y detalle. Las dos fotografías interiores mantienen su encuadre y reciben marcos, sombra y pies de foto más legibles; Contacto y el pie comparten la nueva iluminación. El texto secundario y los controles aumentaron de tamaño. El acento de latón se limita a líneas y bordes, no a texto pequeño sobre marfil. La elevación al pasar el puntero se limita a dispositivos con hover fino; el foco conserva un contorno visible y `prefers-reduced-motion` suprime transiciones.
+
+Son decisiones de interfaz, **no colores oficiales muestreados del logotipo**. Los originales fotográficos de mayor calidad siguen pendientes. El alcance y los criterios están en [opencode-refinamiento-visual.md](opencode-refinamiento-visual.md); las medidas reales y los límites de comprobación en [verificacion.md](verificacion.md).

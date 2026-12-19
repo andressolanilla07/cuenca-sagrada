@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { pageSeo } from '../content/seo.ts';
+import ProductCard from '../components/ProductCard.astro';
+import Icon from '../components/Icon.astro';
+import { products } from '../content/products.ts';
+const seo = pageSeo['/productos/'];
+---
+<BaseLayout {...seo}>
+<section class="products-section section-pad" id="productos" aria-labelledby="products-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">Nuestras elaboraciones</p><h1 class="page-title" id="products-title">La tierra, <em>en lo cotidiano.</em></h1></div>
+          <p>Conoce nuestras elaboraciones botánicas desde La Florida, Pereira. Consulta presentaciones y disponibilidad por WhatsApp.</p>
+        </div>
+        <div class="products-grid">{products.map((product) => <ProductCard product={product} />)}</div>
+        <p class="catalog-note"><Icon name="leaf" size={17} /> Las plantas y mezclas pueden cambiar con la temporada. Consulta disponibilidad por WhatsApp.</p>
+      </div>
+    </section>
+</BaseLayout>

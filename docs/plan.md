@@ -1,6 +1,6 @@
 # Plan de trabajo
 
-Fecha: 17 de diciembre de 2026 (America/Bogota).
+Actualizado: 19 de diciembre de 2026 (America/Bogota).
 
 ## Objetivo
 
@@ -8,16 +8,23 @@ Ayudar a las personas a conocer Cuenca Sagrada, comprender qué ofrece y de dón
 
 ## Primera versión
 
-Se propone una página principal con navegación por secciones, adecuada para la oferta actual de pocos productos. Se crearán fichas con URL propia si el contenido y las necesidades de búsqueda justifican esa separación.
+El usuario eligió un sitio multipágina: cada opción del menú abre una página independiente. La portada presenta la marca y enlaza al contenido completo, sin repetir todas las páginas interiores.
+
+| Página | Ruta |
+| --- | --- |
+| Inicio | / |
+| Nuestra esencia | /nuestra-esencia/ |
+| Productos | /productos/ |
+| Nuestro origen | /nuestro-origen/ |
+| Contacto | /contacto/ |
 
 | Sección | Función | Información pendiente |
 | --- | --- | --- |
 | Inicio | Presentar marca, territorio y llamada al catálogo | Fotografía principal y texto aprobado |
-| Quiénes somos | Explicar propósito, personas e historia | Nombres, funciones, trayectoria y fotografías |
+| Nuestra esencia | Explicar propósito, personas e historia | Historia y datos de trayectoria por validar |
 | Productos | Mostrar fotografías, descripción y presentaciones | Vigencia, variantes, disponibilidad y decisión sobre precios |
-| Origen | Relacionar plantas, elaboración y territorio | Detalles verificables del proceso y fotografías |
-| Experiencias | Presentar talleres si forman parte de la oferta vigente | Actividades, duración, cupos y condiciones |
-| Contacto | Facilitar conversación por WhatsApp | Número activo, horarios, redes y cobertura |
+| Nuestro origen | Relacionar plantas, elaboración y territorio | Detalles verificables del proceso y fotografías |
+| Contacto | Facilitar conversación por WhatsApp | Horarios y cobertura; WhatsApp comercial e Instagram ya incorporados |
 
 Las secciones sin datos se mantienen en la planificación. La interfaz pública no mostrará contenido inventado ni enlaces de reserva ficticios.
 
@@ -32,7 +39,9 @@ Las secciones sin datos se mantienen en la planificación. La interfaz pública 
 
 ## Siguiente entregable
 
-Una propuesta visual de la página de inicio, en móvil y escritorio, basada en los datos adicionales que entregue el negocio.
+El refinamiento visual de la opción 2, Botánica contemporánea, se implementó y verificó localmente el 19 de diciembre de 2026. El encargo y sus criterios están en [opencode-refinamiento-visual.md](opencode-refinamiento-visual.md), y los resultados reales en [verificacion.md](verificacion.md).
+
+Conservar las cinco rutas independientes y el material disponible. La historia y el contenido final requieren revisión del negocio antes de definir la publicación pública.
 
 ## Fuera de la primera versión
 
