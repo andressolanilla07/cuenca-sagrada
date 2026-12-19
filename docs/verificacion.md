@@ -105,3 +105,34 @@ El usuario solicitó activar el enlace del website. Se prepararon la configuraci
 En la preparación local se ejecutó `npm run verify` con la base `/`: 18 archivos sin errores, advertencias o sugerencias, cinco páginas construidas y **15 pruebas aprobadas**. Después se ejecutaron `npm run build` y `npm test` con `DEPLOY_TARGET=github-pages`: cinco páginas y **15 pruebas aprobadas**. Las pruebas comprueban enlaces internos, enlace activo y existencia de imágenes, estilos y script bajo la base correspondiente. `git diff --cached --check` no encontró errores.
 
 El despliegue y las respuestas de la URL pública deben comprobarse en Actions y en el navegador; los resultados de construcción local no acreditan por sí solos que el enlace esté disponible. El procedimiento y las limitaciones del alojamiento están en `despliegue.md`.
+
+## Segunda iteración visual — 19 de diciembre de 2026
+
+Se clonó `origin/main` en una carpeta nueva y se creó `feat/atmosfera-botanica` desde `8380116`, sin arrastrar los commits de la copia local antigua. Sus cambios pendientes se preservaron en la carpeta original y en un parche de respaldo local privado fuera del repositorio. No se modificó `main` ni la configuración del despliegue.
+
+### Comparación visual local
+
+Capturas **antes y después** en la carpeta privada `D:\proyectos\SOL Y LUNA\.scratch-cuenca\atmosfera\`, fuera de Git:
+
+| Ruta | Móvil | Escritorio |
+| --- | --- | --- |
+| Inicio | `antes-inicio-390.png` / `despues-inicio-390.png` | `antes-inicio-1440.png` / `despues-inicio-1440.png` |
+| Nuestra esencia | `antes-nuestra-esencia-390.png` / `despues-nuestra-esencia-390.png` | `antes-nuestra-esencia-1440.png` / `despues-nuestra-esencia-1440.png` |
+| Productos | `antes-productos-390.png` / `despues-productos-390.png` | `antes-productos-1440.png` / `despues-productos-1440.png` |
+| Nuestro origen | `antes-nuestro-origen-390.png` / `despues-nuestro-origen-390.png` | `antes-nuestro-origen-1440.png` / `despues-nuestro-origen-1440.png` |
+| Contacto | `antes-contacto-390.png` / `despues-contacto-390.png` | `antes-contacto-1440.png` / `despues-contacto-1440.png` |
+
+El Jarabe Cantor se distingue ahora del resto del bodegón, las plantas enmarcan la escena y la franja blanca del pie se sustituye por un patrón oliva-marfil de baja intensidad. En las páginas interiores se ven pequeños fragmentos del motivo por encima del contenido. Se revisaron las seis tarjetas y ambas fotografías reales; no se editaron los medios originales. Las capturas de página completa forzaron **solo en la sesión de prueba** la carga de imágenes diferidas para no confundir placeholders con imágenes rotas.
+
+### Comprobaciones ejecutadas
+
+- `npm.cmd ci`: instalación limpia del lockfile, 273 paquetes y cero vulnerabilidades informadas por npm.
+- `npm.cmd run verify` con base `/`: Astro comprobó 18 archivos sin errores, advertencias ni sugerencias; se construyeron cinco páginas; **15 pruebas aprobaron**.
+- Con `DEPLOY_TARGET=github-pages`, `npm.cmd run build` y `npm.cmd test`: cinco páginas bajo `/cuenca-sagrada/` y **15 pruebas aprobadas**. La vista previa local quedó en `http://127.0.0.1:4323/cuenca-sagrada/` mientras el servidor de preview esté activo.
+- Chromium local, antes y después: **35 combinaciones** de cinco rutas y anchos **320, 390, 768, 939, 940, 1024 y 1440 px**. Sin desplazamiento horizontal ni imágenes rotas una vez cargadas. Se midieron enlace activo, un h1 por página, las seis tarjetas y el cambio de menú a 939/940 px. Capturas comparadas a 390 y 1440 px.
+- En la vista construida de Pages: menú móvil abierto con cinco destinos; Escape lo cerró y devolvió foco al botón con contorno de **3 px**; el enlace Productos navegó a `/cuenca-sagrada/productos/` y cerró el menú. El detalle de Jarabe Cantor se abrió por clic y se cerró con Espacio conservando el foco visible. Los seis enlaces de consulta y el botón flotante conservan `wa.me/573046802530` y mensajes codificados; **no se enviaron mensajes**.
+- La vista previa local devolvió HTTP **200** para las cinco rutas y para `/cuenca-sagrada/media/identidad-original.webp`. El fondo de la franja y el detalle interior computan esa URL bajo la base de Pages, no `/media/` desde la raíz.
+- Contraste por luminancia relativa WCAG de las combinaciones conservadas más relevantes: tinta/marfil **11,32:1**; texto secundario/verde claro **5,28:1**; texto claro/verde iluminado **5,22:1**; etiqueta clara/verde iluminado **5,17:1**; blanco/botón WhatsApp **5,68:1**. Los motivos nuevos son decorativos y no se sitúan detrás del texto. No se realizó medición píxel a píxel de fotografías.
+- `prefers-reduced-motion: reduce` emulado en Chromium: desplazamiento `auto` y transición del botón flotante `0s`; no se añadieron animaciones. Una simulación de raíz tipográfica al **200 %** a 390 y 768 px en las cinco páginas no produjo desbordamiento; no sustituye una prueba de zoom real en cada navegador.
+
+Se conserva `noindex, nofollow` y el robots de exclusión, cubiertos por las pruebas de salida. **Pendientes:** Safari/iPhone físico, lector de pantalla, auditoría completa WCAG y fotografías originales de mejor calidad. Las pruebas visuales son emulación de Chromium; no se ejecutó Lighthouse ni se midió rendimiento. La rama de revisión no despliega Pages.

@@ -79,3 +79,11 @@ El 19 de diciembre de 2026 se refinó la interfaz local, conservando la opción 
 Las tarjetas tienen fondos iluminados por familia, una sombra de contacto discreta, una superficie marfil y un tratamiento consistente de borde y detalle. Las dos fotografías interiores mantienen su encuadre y reciben marcos, sombra y pies de foto más legibles; Contacto y el pie comparten la nueva iluminación. El texto secundario y los controles aumentaron de tamaño. El acento de latón se limita a líneas y bordes, no a texto pequeño sobre marfil. La elevación al pasar el puntero se limita a dispositivos con hover fino; el foco conserva un contorno visible y `prefers-reduced-motion` suprime transiciones.
 
 Son decisiones de interfaz, **no colores oficiales muestreados del logotipo**. Los originales fotográficos de mayor calidad siguen pendientes. El alcance y los criterios están en [opencode-refinamiento-visual.md](opencode-refinamiento-visual.md); las medidas reales y los límites de comprobación en [verificacion.md](verificacion.md).
+
+## Segunda iteración: atmósfera botánica
+
+Partiendo de la instantánea publicada de `main`, se reforzó la jerarquía del bodegón sin cambiar sus fotografías: **Jarabe Cantor** es el protagonista; sales y aroma son acompañantes, las hojas y lavanda enmarcan el centro y los cítricos se reducen a un acento frontal. El halo es difuso y localizado; la sombra bajo los envases y la base se ajustaron para que el frasco principal se perciba apoyado. El panel verde, los textos y los botones no se alteraron.
+
+La franja del pie usa ahora el recurso geométrico original mezclado con una superficie oliva-marfil y una veladura de baja intensidad. Pequeños fragmentos del borde superior de ese mismo recurso aparecen en Nuestra esencia, Productos y Nuestro origen, en espacios libres de texto y controles. La URL de la imagen procede del layout compartido y respeta tanto `/` como `/cuenca-sagrada/`. No se extrajo ni reprodujo el logotipo del centro de la imagen para estos detalles; solo se muestra su banda geométrica superior. La decoración no recibe foco ni intercepta punteros.
+
+No se añadieron animaciones, recursos nuevos o dependencias. La identidad, las cinco rutas, los datos comerciales y la vista no indexable siguen intactos. Las capturas comparativas y las verificaciones se documentan en [verificacion.md](verificacion.md).

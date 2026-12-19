@@ -76,19 +76,21 @@ h2 em, .page-title em { font-weight: 500; }
 
 /* The selected split composition, using artwork and photos from the catalogue. */
 .hero { display: grid; grid-template-columns: .97fr 1.03fr; width: min(100% - 48px, 1488px); min-height: 606px; margin: 30px auto 0; border: 1px solid #c8d0b7; border-radius: var(--radius); overflow: hidden; box-shadow: 0 2px 6px #29391f14, 0 22px 58px #29391f21, 0 58px 100px #29391f0d; }
-.hero-gallery { position: relative; min-width: 0; min-height: 606px; overflow: hidden; background: radial-gradient(ellipse 58% 55% at 52% 38%, #f4f3e5 0%, #e6ead8 62%, transparent 100%), linear-gradient(145deg, #e7eadd, #ced6ba); }
-.hero-gallery::before { content: ''; position: absolute; width: 72%; height: 82%; left: 16%; top: 10%; border-radius: 46% 46% 4px 4px; background: linear-gradient(125deg, #e4e7d6, #cbd3b7); box-shadow: inset 0 2px 18px #ffffff69, 0 10px 26px #4357371c; }
-.hero-gallery::after { content: ''; position: absolute; inset: auto 8% 7% 8%; height: 7%; border-radius: 50%; background: #283b2840; filter: blur(22px); pointer-events: none; }
+.hero-gallery { position: relative; min-width: 0; min-height: 606px; overflow: hidden; background: radial-gradient(ellipse 54% 55% at 50% 43%, #f7f5e8 0%, #e8eddc 57%, transparent 100%), linear-gradient(145deg, #e4e9da, #cbd5b8); }
+.hero-gallery::before { content: ''; position: absolute; width: 70%; height: 82%; left: 15%; top: 9%; border-radius: 46% 46% 4px 4px; background: radial-gradient(ellipse at 47% 37%, #f3f3e8, #d1dbc2 76%); box-shadow: inset 0 2px 18px #ffffff69, 0 10px 26px #4357371c; }
+.hero-gallery::after { content: ''; position: absolute; inset: auto 12% 7% 12%; height: 7%; border-radius: 50%; background: #283b2836; filter: blur(14px); pointer-events: none; }
 .hero-gallery-top { position: absolute; z-index: 3; top: 28px; left: 35px; right: 35px; display: flex; justify-content: space-between; align-items: center; font-size: 9px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
 .hero-still-life { position: absolute; inset: 55px 18px 44px; }
+.hero-still-life::before { content: ''; position: absolute; left: 20%; top: 9%; width: 62%; height: 67%; border-radius: 50%; background: radial-gradient(ellipse, #fffbeaaf, #fffbea00 73%); pointer-events: none; }
+.hero-still-life::after { content: ''; position: absolute; z-index: 2; left: 12%; right: 11%; bottom: 12%; height: 7%; border-radius: 50%; background: radial-gradient(ellipse, #27392380, #27392300 73%); filter: blur(6px); pointer-events: none; }
 .hero-still-life img { position: absolute; object-fit: contain; filter: drop-shadow(4px 14px 10px #283a2538); }
-.still-leaf { width: 65%; height: 100%; top: -8%; left: -17%; transform: rotate(-17deg); opacity: .92; }
-.still-lavender { width: 36%; height: 78%; right: -1%; top: -2%; transform: rotate(10deg); }
-.still-plinth { position: absolute; left: 5%; right: 4%; bottom: 8%; height: 15%; border-radius: 50%; background: linear-gradient(175deg, #d7ddc4 7%, #b1bc98 73%, #9cae86); box-shadow: inset 0 4px 7px #fff9, inset 0 -9px 12px #667a4b25, 0 13px 17px #36482c38, 0 28px 35px #36482c1f; }
-.hero-still-life .still-jar { width: 40%; height: 78%; left: 29%; bottom: 6%; z-index: 2; transform: rotate(-2deg); filter: drop-shadow(5px 18px 8px #293a285e); }
-.hero-still-life .still-salts { width: 34%; height: 47%; left: 3%; bottom: 5%; z-index: 3; filter: drop-shadow(5px 11px 7px #293a2850); }
-.hero-still-life .still-aroma { width: 23%; height: 55%; right: 7%; bottom: 5%; z-index: 3; transform: rotate(3deg); filter: drop-shadow(4px 12px 5px #293a285e); }
-.still-citrus { width: 33%; height: 22%; left: 34%; bottom: 3%; z-index: 4; transform: rotate(-8deg); }
+.still-leaf { width: 61%; height: 102%; top: -13%; left: -20%; transform: rotate(-18deg); opacity: .77; }
+.still-lavender { width: 32%; height: 78%; right: -4%; top: -8%; transform: rotate(8deg); opacity: .87; }
+.still-plinth { position: absolute; z-index: 1; left: 7%; right: 6%; bottom: 8%; height: 15%; border-radius: 50%; background: linear-gradient(175deg, #d7ddc4 7%, #b1bc98 73%, #9cae86); box-shadow: inset 0 4px 7px #fff9, inset 0 -9px 12px #667a4b25, 0 13px 17px #36482c38, 0 28px 35px #36482c1f; }
+.hero-still-life .still-jar { width: 48%; height: 86%; left: 25%; bottom: 2%; z-index: 3; transform: rotate(-2deg); filter: drop-shadow(6px 19px 8px #293a2866); }
+.hero-still-life .still-salts { width: 29%; height: 42%; left: 6%; bottom: 6%; z-index: 4; filter: drop-shadow(5px 11px 6px #293a2850); }
+.hero-still-life .still-aroma { width: 18%; height: 48%; right: 10%; bottom: 7%; z-index: 4; transform: rotate(3deg); filter: drop-shadow(4px 12px 5px #293a285e); }
+.still-citrus { width: 24%; height: 18%; left: 39%; bottom: 2%; z-index: 5; transform: rotate(-8deg); }
 .hero-gallery-caption { position: absolute; display: flex; align-items: center; justify-content: space-between; left: 35px; right: 35px; bottom: 25px; font-size: 9px; letter-spacing: .1em; text-transform: uppercase; }
 .tiny-cross { font-size: 20px; font-weight: 400; }
 .hero-content { position: relative; display: flex; align-items: center; overflow: hidden; padding: 58px clamp(38px, 5.2vw, 84px); color: var(--paper); background: radial-gradient(ellipse 75% 70% at 94% 8%, #52673d78, transparent 80%), radial-gradient(ellipse 90% 80% at 10% 100%, #15291e8c, transparent 75%), linear-gradient(125deg, #35482b, #20321f 72%); }
@@ -114,6 +116,15 @@ h2 em, .page-title em { font-weight: 500; }
 .values-dot { color: #8b957b; }
 
 .essence-grid { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 100px; }
+.essence, .origin, .products-section { position: relative; }
+.essence::before, .origin::before, .products-section::before {
+  content: ''; position: absolute; top: 26px; right: max(32px, calc((100% - 1264px) / 2));
+  width: 112px; height: 29px; background-image: var(--brand-pattern-image);
+  background-size: 260px auto; background-position: left top; background-repeat: repeat-x;
+  background-color: #d7e0c9; background-blend-mode: multiply; opacity: .28;
+  mask-image: linear-gradient(90deg, transparent, #000 20% 80%, transparent);
+  pointer-events: none;
+}
 .essence-text { padding-top: 4px; }
 .essence-text .lead { margin-top: 25px; }
 .person-portrait { margin: 0; border: 1px solid #d5d9c8; border-radius: var(--radius); overflow: hidden; background: var(--surface); box-shadow: var(--shadow-soft); }
@@ -160,7 +171,8 @@ h2 em, .page-title em { font-weight: 500; }
 .origin-photo { position: relative; margin: 0; background: #e5e7d8; border: 1px solid #cbd4bd; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-soft); }
 .origin-photo > img { width: 100%; height: 510px; object-fit: cover; object-position: 50% 40%; }
 .origin-photo figcaption { position: absolute; bottom: 22px; left: 22px; right: 22px; display: flex; align-items: center; gap: 9px; padding: 13px 15px; border-left: 3px solid var(--brass); background: #fbfaf4f2; box-shadow: 0 3px 14px #26351d2e; font-size: 13px; line-height: 1.7; }
-.brand-pattern { height: 44px; background-size: 260px auto; background-position: left top; background-repeat: repeat-x; border-top: 1px solid var(--line); }
+.brand-pattern { position: relative; height: 38px; background-image: var(--brand-pattern-image); background-color: #cbd7bd; background-blend-mode: multiply; background-size: 260px auto; background-position: left top; background-repeat: repeat-x; border-block: 1px solid #b7c5aa; }
+.brand-pattern::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #e0e7d8b8, #d9e2d1c9); pointer-events: none; }
 .origin-copy .lead { margin-top: 25px; }
 .origin-copy > p:not(.eyebrow):not(.lead) { margin-top: 15px; font-size: 15px; line-height: 1.85; color: var(--muted); }
 .origin-copy .text-link { margin-top: 26px; }
@@ -262,8 +274,14 @@ h2 em, .page-title em { font-weight: 500; }
   .button-cream { margin-top: 24px; }
   .hero-secondary { margin-top: 7px; }
   .hero-location { margin-top: 20px; font-size: 10px; }
-  .hero-gallery { min-height: 360px; }
+  .hero-gallery { min-height: 390px; }
   .hero-still-life { max-width: 460px; width: calc(100% - 44px); margin-inline: auto; }
+  .hero-still-life .still-jar { width: 54%; height: 91%; left: 23%; bottom: 3%; }
+  .hero-still-life .still-salts { width: 31%; height: 41%; left: 2%; bottom: 7%; }
+  .hero-still-life .still-aroma { width: 19%; height: 48%; right: 7%; bottom: 8%; }
+  .still-leaf { width: 66%; left: -21%; top: -15%; }
+  .still-lavender { width: 34%; right: -6%; }
+  .still-citrus { width: 25%; height: 17%; left: 39%; bottom: 2%; }
   .hero-gallery::before { left: 24%; width: 54%; }
   .hero-gallery-top { font-size: 8px; left: 26px; right: 26px; }
   .hero-gallery-caption { left: 26px; right: 26px; bottom: 20px; }
