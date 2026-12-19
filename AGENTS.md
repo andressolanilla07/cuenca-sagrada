@@ -8,11 +8,11 @@ El usuario confirmó un portafolio responsive con productos, origen, quiénes so
 
 El usuario autorizó continuar con el material disponible el 18 de diciembre de 2026. Instagram oficial: https://www.instagram.com/cuenca_sagrada_lab/. La marca sigue siendo Cuenca Sagrada; «lab» pertenece al identificador de Instagram.
 
-Se permite implementar y verificar la primera versión. El despliegue público, el dominio definitivo y las integraciones adicionales siguen pendientes. Mantener la vista previa fuera de indexación hasta definir la publicación real.
+Andrés autorizó el 19 de diciembre de 2026 habilitar un enlace público de revisión mediante GitHub Pages. El despliegue se realiza desde main tras las verificaciones, con las cinco rutas y sus recursos bajo /cuenca-sagrada/. El dominio definitivo, la indexación y las integraciones adicionales siguen pendientes. Mantener noindex en esta vista de revisión. Leer docs/despliegue.md.
 
 El usuario pidió separar el sitio en cinco páginas independientes. Conservar Inicio, Nuestra esencia, Productos, Nuestro origen y Contacto como rutas propias; no volver a concentrar su contenido completo en la portada. El diseño de Botánica contemporánea se mantiene.
 
-El 19 de diciembre de 2026, después de conocer el carácter público del repositorio y la autorización que faltaba, Andrés indicó subir la versión actual a GitHub. Esta autorización comprende el código, la documentación y los recursos web existentes, incluidas las dos fotografías de Juanita incorporadas al sitio. La fotografía de trabajo con tabaco y el catálogo original siguen fuera del repositorio. El despliegue del sitio y la indexación continúan pendientes.
+El 19 de diciembre de 2026, después de conocer el carácter público del repositorio y la autorización que faltaba, Andrés indicó subir la versión actual a GitHub. Esta autorización comprende el código, la documentación y los recursos web existentes, incluidas las dos fotografías de Juanita incorporadas al sitio. Después solicitó activar el enlace público para revisar el website. La fotografía de trabajo con tabaco y el catálogo original siguen fuera del repositorio; no activar la indexación ni otras integraciones por esta autorización.
 
 ## Al reanudar la implementación
 

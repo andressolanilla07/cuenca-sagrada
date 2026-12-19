@@ -6,6 +6,8 @@ import { navigation, site } from '../src/content/site.ts';
 import { pageSeo } from '../src/content/seo.ts';
 import { assetUrl, whatsappUrl } from '../src/lib/links.ts';
 
+const buildBase = process.env.DEPLOY_TARGET === 'github-pages' ? '/cuenca-sagrada/' : '/';
+
 const builtPages = navigation.map(({ href, label }) => ({
   href,
   label,
@@ -70,12 +72,12 @@ test('las cinco páginas se construyen con navegación propia y un título princ
     }
     const nav = page.html.match(/<nav\b[^>]*id="main-navigation"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
     assert.ok(nav, page.href);
-    for (const item of navigation) assert.ok(nav.includes('href="' + item.href + '"'), item.href);
+    for (const item of navigation) assert.ok(nav.includes('href="' + assetUrl(item.href, buildBase) + '"'), item.href);
     const active = [...nav.matchAll(/<a\b[^>]*aria-current="page"[^>]*>/g)];
     assert.equal(active.length, 1, page.href);
-    assert.ok(active[0]?.[0].includes('href="' + page.href + '"'), page.href);
+    assert.ok(active[0]?.[0].includes('href="' + assetUrl(page.href, buildBase) + '"'), page.href);
     for (const link of page.html.matchAll(/<a\b[^>]*href="(\/[^"]*)"/g)) {
-      assert.ok(navigation.some((item) => item.href === link[1]), link[1]);
+      assert.ok(navigation.some((item) => assetUrl(item.href, buildBase) === link[1]), link[1]);
     }
     const title = page.html.match(/<title>([^<]+)<\/title>/)?.[1];
     assert.ok(title);
@@ -130,12 +132,27 @@ test('todas las imágenes del documento tienen recurso y texto alternativo', () 
   for (const match of html.matchAll(/<img\s[^>]*>/g)) {
     const src = match[0].match(/\bsrc="([^"]+)"/)?.[1];
     assert.ok(src);
-    assert.ok(src.startsWith('/media/'));
-    assert.ok(existsSync(new URL('../dist' + src, import.meta.url)), src);
+    assert.ok(src.startsWith(assetUrl('media/', buildBase)));
+    assert.ok(existsSync(new URL('../dist' + src.slice(buildBase.length - 1), import.meta.url)), src);
     assert.match(match[0], /\balt="/);
   }
   assert.ok(html.includes('juanita-productos.webp'));
   assert.ok(html.includes('juanita-cultivo.webp'));
+});
+
+test('los estilos y scripts construidos respetan la ruta del alojamiento', () => {
+  const resources = new Set([...html.matchAll(/<(?:link|script)\b[^>]*\b(?:href|src)="(\/[^\"]+)"/g)].map((match) => {
+    assert.ok(match[1]);
+    return match[1];
+  }));
+  assert.ok([...resources].some((resource) => resource.endsWith('.css')));
+  assert.ok(resources.has(assetUrl('scripts/navigation.js', buildBase)));
+  for (const resource of resources) {
+    assert.ok(resource.startsWith(buildBase), resource);
+    const path = resource.slice(buildBase.length - 1).split(/[?#]/)[0];
+    assert.ok(path);
+    assert.ok(existsSync(new URL('../dist' + path, import.meta.url)), resource);
+  }
 });
 
 test('los enlaces externos están completos y aíslan las pestañas nuevas', () => {

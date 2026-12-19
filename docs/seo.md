@@ -6,7 +6,7 @@ La primera versión tiene cinco rutas HTML independientes, títulos y descripcio
 
 Los metadatos se editan en `src/content/seo.ts`. No se utiliza la etiqueta meta keywords: Google indica que no tiene efecto en indexación ni posicionamiento.
 
-La vista previa sigue siendo local y lleva `noindex, nofollow` y robots de exclusión. No se ha presentado el sitio a Google ni medido posicionamiento, impresiones o tráfico. El dominio provisional no se declara como una dirección real.
+El usuario autorizó una vista pública de revisión en GitHub Pages, además del desarrollo local. Conserva `noindex, nofollow` en cada página y el robots de exclusión del proyecto. No se ha presentado el sitio a Google ni medido posicionamiento, impresiones o tráfico. El dominio provisional no se declara como una dirección real. La URL de revisión y sus límites están en `despliegue.md`.
 
 ## Temas de búsqueda iniciales
 

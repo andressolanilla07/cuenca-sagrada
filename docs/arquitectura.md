@@ -66,7 +66,7 @@ No se integrará la API de WhatsApp ni se almacenarán mensajes de clientes.
 
 ## Publicación y evolución
 
-GitHub almacena código y documentación; el alojamiento del sitio se elegirá por separado. No hay despliegue configurado.
+GitHub almacena código y documentación. Andrés autorizó un enlace público de revisión con GitHub Pages; la configuración y el flujo de publicación están descritos en [despliegue.md](despliegue.md). La construcción para ese alojamiento utiliza la base /cuenca-sagrada/ sin cambiar las rutas lógicas ni el desarrollo local habitual.
 
 El sitio estático podrá alojarse en un proveedor compatible con la salida generada. Al elegirlo se revisarán dominio, condiciones comerciales, límites, seguridad y mantenimiento. Por ahora se conserva fuera de indexación; no se declara el dominio provisional como URL canónica.
 

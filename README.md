@@ -18,7 +18,9 @@ Incluye:
 - Tipografías locales, imágenes WebP y HTML estático.
 - Contenido, componentes, enlaces y estilos separados.
 
-El sitio no está desplegado públicamente. La vista previa lleva `noindex, nofollow` y un archivo robots de exclusión. El dominio `cuencasagrada.co` sigue siendo provisional.
+Vista de revisión configurada en GitHub Pages: **[Abrir Cuenca Sagrada](https://andressolanilla07.github.io/cuenca-sagrada/)**. La disponibilidad del despliegue se comprueba en Actions y en la URL publicada.
+
+La vista previa lleva `noindex, nofollow` y un archivo robots de exclusión. El dominio `cuencasagrada.co` sigue siendo provisional.
 
 ## Ejecutar
 
@@ -54,7 +56,7 @@ npm audit --audit-level=moderate
 
 Las pruebas cubren enlaces y mensajes de WhatsApp, contacto comercial, rutas de recursos, catálogo, destinos de navegación, enlaces externos, límites de la vista previa y compatibilidad del analizador SVG actualizado.
 
-La automatización de GitHub ejecuta estas verificaciones en cada PR y en cambios de `main`; no incluye despliegue.
+La automatización verifica tanto las rutas locales como las rutas de GitHub Pages en cada PR y en cambios de `main`. El flujo `deploy-pages.yml` verifica y publica `dist/` cuando cambia `main`; también puede ejecutarse manualmente desde Actions.
 
 ## Actualizar contenido
 
@@ -78,12 +80,13 @@ No se deben añadir precios, testimonios, promesas terapéuticas, credenciales o
 | [Recursos](docs/recursos.md) | Procedencia de fotografías y decisiones confirmadas |
 | [Verificación](docs/verificacion.md) | Resultados de comprobación y límites |
 | [Base SEO](docs/seo.md) | Temas de búsqueda, metadatos y pasos para publicación e indexación |
+| [Despliegue](docs/despliegue.md) | Enlace de revisión, GitHub Pages y comprobación de las rutas |
 | [Encargo visual para OpenCode](docs/opencode-refinamiento-visual.md) | Refinamiento premium, alcance, archivos previstos y criterios de aceptación |
 | [Colaboración](AGENTS.md) | Continuidad para colaboradores y OpenCode |
 
 ## Pendientes para publicación
 
-Andrés autorizó el 19 de diciembre de 2026 subir esta versión, incluidos sus recursos web, al repositorio público. La implementación y el refinamiento se respaldan en la rama `feat/portafolio-botanica`. La publicación del código en GitHub es independiente del despliegue del sitio, que sigue pendiente.
+Andrés autorizó el 19 de diciembre de 2026 subir esta versión, incluidos sus recursos web, al repositorio público y después activar un enlace de revisión con GitHub Pages. El dominio definitivo y la indexación siguen pendientes.
 
 Historia completa, revisión editorial final, fotografías de mayor calidad, vigencia de oferta, cobertura de entregas y horarios. Definir dominio y alojamiento antes de activar indexación, URL canónica y sitemap.
 

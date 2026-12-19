@@ -97,3 +97,11 @@ Andrés autorizó subir la versión actual, incluidos sus recursos web, al repos
 La primera rama pública de implementación se prepara como una instantánea revisada sobre la documentación inicial de main; no incorpora los commits locales anteriores que contenían esos datos. Antes de volver a subir cambios desde una copia local antigua, sincronizar su historia y archivos con la rama remota revisada. Conservar cualquier respaldo del historial anterior únicamente en almacenamiento privado.
 
 En la instantánea revisada se ejecutó `npm run verify`: 18 archivos comprobados, cero errores de Astro/TypeScript, cinco páginas construidas y 14 pruebas aprobadas. Se normalizaron espacios al final de línea y líneas vacías finales heredadas antes de comprobar `git diff --cached --check`. La primera ejecución de comprobación en la carpeta temporal se inició antes de terminar de copiar las dependencias y falló por un módulo ausente; la ejecución posterior con la copia completa pasó. CI se consulta en el PR; no se le atribuyen resultados anticipados. Publicar el repositorio no activa un alojamiento del sitio ni cambia noindex.
+
+## Enlace público de revisión — 19 de diciembre de 2026
+
+El usuario solicitó activar el enlace del website. Se prepararon la configuración de Astro para GitHub Pages, un workflow de despliegue desde main y comprobaciones de rutas bajo `/cuenca-sagrada/`, conservando las cinco páginas, WhatsApp y noindex.
+
+En la preparación local se ejecutó `npm run verify` con la base `/`: 18 archivos sin errores, advertencias o sugerencias, cinco páginas construidas y **15 pruebas aprobadas**. Después se ejecutaron `npm run build` y `npm test` con `DEPLOY_TARGET=github-pages`: cinco páginas y **15 pruebas aprobadas**. Las pruebas comprueban enlaces internos, enlace activo y existencia de imágenes, estilos y script bajo la base correspondiente. `git diff --cached --check` no encontró errores.
+
+El despliegue y las respuestas de la URL pública deben comprobarse en Actions y en el navegador; los resultados de construcción local no acreditan por sí solos que el enlace esté disponible. El procedimiento y las limitaciones del alojamiento están en `despliegue.md`.
