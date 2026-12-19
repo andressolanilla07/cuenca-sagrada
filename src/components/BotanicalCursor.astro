@@ -27,4 +27,19 @@
   @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
     .botanical-cursor:not([hidden]) { display: block; }
   }
+
+  @media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+    :global(body) {
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M2 2v18l4.7-4.3L10.5 23l3.5-1.8L10 14h7Z' fill='%23000' stroke='%23fff' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 1 1, auto;
+    }
+
+    :global(:where(p, h1, h2, h3, li, figcaption, blockquote, span, strong, em, small, input, textarea, [contenteditable="true"])) {
+      cursor: text;
+    }
+
+    :global(:where(a[href], button, summary)),
+    :global(:where(a[href], button, summary) *) {
+      cursor: pointer;
+    }
+  }
 </style>

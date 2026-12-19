@@ -90,6 +90,8 @@ No se añadieron animaciones, recursos nuevos o dependencias. La identidad, las 
 
 ## Detalle botánico junto al cursor
 
-Andrés solicitó después una florecita discreta junto al puntero. Un componente compartido añade un SVG decorativo de 16 px, en oliva con contorno marfil para distinguirlo sobre ambas superficies. Conserva el cursor del sistema, incluidos sus estados de enlace y selección; el color de la flecha sigue dependiendo del navegador y del sistema operativo.
+Andrés solicitó después una florecita discreta junto al puntero. Un componente compartido añade un SVG decorativo de 16 px, en oliva con contorno marfil para distinguirlo sobre ambas superficies. La primera implementación conservaba íntegramente el cursor del sistema, incluidos sus estados de enlace y selección.
 
 La flor solo se muestra con ratón, hover y puntero fino, sin movimiento reducido ni colores forzados. Se oculta al usar teclado, pulsar, arrastrar, desplazar la página, abandonar la ventana o entrar en un campo editable. No recibe foco ni intercepta clics, queda fuera del árbol de accesibilidad y limita su posición al viewport. El script externo usa la base del alojamiento; solo solicita un fotograma cuando cambia la posición, sin bucle, retraso, giro ni estela. No añade dependencias. Sin JavaScript, la decoración permanece oculta y la navegación conserva su funcionamiento.
+
+Como ajuste posterior, en esos dispositivos con hover y puntero fino se ofrece una flecha SVG negra de 24 px con contorno blanco fino y punto activo en la punta. Su declaración termina en `auto`: si no se carga el recurso embebido, queda el cursor estándar. En enlaces y controles se conserva la mano (`pointer`), y sobre texto seleccionable o campos editables la barra (`text`). Con tacto o colores forzados se conserva el cursor del sistema; la preferencia de movimiento reducido oculta la flor, pero no altera la flecha estática. No se utiliza `cursor: none` ni se sustituye la flor existente.
