@@ -87,3 +87,9 @@ Partiendo de la instantánea publicada de `main`, se reforzó la jerarquía del 
 La franja del pie usa ahora el recurso geométrico original mezclado con una superficie oliva-marfil y una veladura de baja intensidad. Pequeños fragmentos del borde superior de ese mismo recurso aparecen en Nuestra esencia, Productos y Nuestro origen, en espacios libres de texto y controles. La URL de la imagen procede del layout compartido y respeta tanto `/` como `/cuenca-sagrada/`. No se extrajo ni reprodujo el logotipo del centro de la imagen para estos detalles; solo se muestra su banda geométrica superior. La decoración no recibe foco ni intercepta punteros.
 
 No se añadieron animaciones, recursos nuevos o dependencias. La identidad, las cinco rutas, los datos comerciales y la vista no indexable siguen intactos. Las capturas comparativas y las verificaciones se documentan en [verificacion.md](verificacion.md).
+
+## Detalle botánico junto al cursor
+
+Andrés solicitó después una florecita discreta junto al puntero. Un componente compartido añade un SVG decorativo de 16 px, en oliva con contorno marfil para distinguirlo sobre ambas superficies. Conserva el cursor del sistema, incluidos sus estados de enlace y selección; el color de la flecha sigue dependiendo del navegador y del sistema operativo.
+
+La flor solo se muestra con ratón, hover y puntero fino, sin movimiento reducido ni colores forzados. Se oculta al usar teclado, pulsar, arrastrar, desplazar la página, abandonar la ventana o entrar en un campo editable. No recibe foco ni intercepta clics, queda fuera del árbol de accesibilidad y limita su posición al viewport. El script externo usa la base del alojamiento; solo solicita un fotograma cuando cambia la posición, sin bucle, retraso, giro ni estela. No añade dependencias. Sin JavaScript, la decoración permanece oculta y la navegación conserva su funcionamiento.

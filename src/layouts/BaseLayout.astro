@@ -10,6 +10,7 @@ import { pageSeo } from '../content/seo.ts';
 import { assetUrl } from '../lib/links.ts';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import BotanicalCursor from '../components/BotanicalCursor.astro';
 interface Props { title?: string; description?: string }
 const { title = pageSeo['/'].title, description = pageSeo['/'].description } = Astro.props;
 const asset = (path: string) => assetUrl(path, import.meta.env.BASE_URL);
@@ -36,6 +37,8 @@ const asset = (path: string) => assetUrl(path, import.meta.env.BASE_URL);
     <main id="contenido" tabindex="-1"><slot /></main>
     <div class="brand-pattern" aria-hidden="true"></div>
     <Footer />
+    <BotanicalCursor />
     <script is:inline src={asset('scripts/navigation.js')} defer></script>
+    <script is:inline src={asset('scripts/botanical-cursor.js')} defer></script>
   </body>
 </html>

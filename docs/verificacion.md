@@ -136,3 +136,20 @@ El Jarabe Cantor se distingue ahora del resto del bodegón, las plantas enmarcan
 - `prefers-reduced-motion: reduce` emulado en Chromium: desplazamiento `auto` y transición del botón flotante `0s`; no se añadieron animaciones. Una simulación de raíz tipográfica al **200 %** a 390 y 768 px en las cinco páginas no produjo desbordamiento; no sustituye una prueba de zoom real en cada navegador.
 
 Se conserva `noindex, nofollow` y el robots de exclusión, cubiertos por las pruebas de salida. **Pendientes:** Safari/iPhone físico, lector de pantalla, auditoría completa WCAG y fotografías originales de mejor calidad. Las pruebas visuales son emulación de Chromium; no se ejecutó Lighthouse ni se midió rendimiento. La rama de revisión no despliega Pages.
+
+## Detalle floral del cursor — 19 de diciembre de 2026
+
+Se añadió `src/components/BotanicalCursor.astro`, con SVG decorativo y estilos acotados, y `public/scripts/botanical-cursor.js`, con activación progresiva por capacidades y preferencias. `BaseLayout.astro` los comparte entre las cinco rutas y construye la URL del script con la base del alojamiento. Se actualizaron las decisiones de diseño y las instrucciones de continuidad; no se cambiaron dependencias, contenido, medios, navegación ni despliegue.
+
+### Comprobaciones de esta intervención
+
+- `npm.cmd run verify` con base `/` y telemetría desactivada: **20 archivos comprobados, cero errores, advertencias y sugerencias**; cinco páginas construidas y **15 pruebas aprobadas**.
+- `DEPLOY_TARGET=github-pages`, `npm.cmd run build` y `npm.cmd test`: cinco páginas y **15 pruebas aprobadas**. Las pruebas existentes comprueban también la existencia del nuevo script externo bajo `/cuenca-sagrada/`.
+- `node --check public/scripts/botanical-cursor.js`: sin errores de sintaxis.
+- Chromium, vista construida: flor visible al mover el ratón en las cinco rutas; en Inicio se midieron **16 × 16 px**, `pointer-events: none`, `aria-hidden="true"` y el desplazamiento respecto al puntero. Se comprobó su presencia sobre los paneles claro y oscuro, el cursor nativo `auto` y el cursor `pointer` sobre el enlace de productos. La prueba de impacto en el centro de ese enlace devolvió el propio enlace y el clic navegó correctamente a Productos.
+- Tab ocultó la flor y conservó el foco visible de **3 px**. Inicio a **390 px** no mostró desbordamiento: el menú abrió sus cinco enlaces y Escape lo cerró, devolvió el foco a «Abrir menú» y mantuvo oculta la flor. Las otras cuatro rutas tampoco mostraron desbordamiento ni imágenes rotas dentro del área visible en la revisión de escritorio.
+- La vista de `4323` seguía sirviendo la construcción anterior. Se dejó una vista nueva de la construcción comprobada en **http://127.0.0.1:4324/cuenca-sagrada/**, servida solo en localhost mientras el servidor permanezca activo. No es un enlace accesible desde el teléfono de Juanita.
+
+Se inspeccionaron las condiciones de tacto, movimiento reducido y colores forzados en CSS y JavaScript; **no se emularon esas preferencias ni se probó un dispositivo táctil físico en esta intervención**. Siguen pendientes Safari, lector de pantalla y auditoría completa de accesibilidad. No se enviaron mensajes ni se modificó `main` o la web pública.
+
+Por las restricciones de escritura del entorno, esta intervención se preparó en una copia de trabajo temporal del mismo commit público. La carpeta de D permanece sin estos cambios hasta sincronizarla con la rama remota actualizada; antes de continuar allí, comprobar el estado, conservar cualquier cambio local y hacer una actualización por avance rápido. No copiar el historial de la carpeta antigua.
