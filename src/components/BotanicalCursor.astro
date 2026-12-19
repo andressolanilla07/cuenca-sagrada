@@ -1,0 +1,45 @@
+<div class="botanical-cursor" data-botanical-cursor aria-hidden="true" hidden>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" focusable="false">
+    <g stroke="#f7f5ed" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 9C5 2 19 2 12 9ZM15 11C17 1 24 13 15 11ZM15 14C24 12 17 24 15 14ZM12 16C19 23 5 23 12 16ZM9 14C7 24 0 12 9 14ZM9 11C0 13 7 1 9 11Z" />
+      <circle cx="12" cy="12.5" r="3" />
+    </g>
+    <g stroke="#3d4c2b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 9C5 2 19 2 12 9ZM15 11C17 1 24 13 15 11ZM15 14C24 12 17 24 15 14ZM12 16C19 23 5 23 12 16ZM9 14C7 24 0 12 9 14ZM9 11C0 13 7 1 9 11Z" />
+      <circle cx="12" cy="12.5" r="3" fill="#f7f5ed" />
+    </g>
+  </svg>
+</div>
+
+<style>
+  .botanical-cursor {
+    display: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 80;
+    width: 16px;
+    height: 16px;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+    .botanical-cursor:not([hidden]) { display: block; }
+  }
+
+  @media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+    :global(body) {
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M2 2v18l4.7-4.3L10.5 23l3.5-1.8L10 14h7Z' fill='%23000' stroke='%23fff' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 1 1, auto;
+    }
+
+    :global(:where(p, h1, h2, h3, li, figcaption, blockquote, span, strong, em, small, input, textarea, [contenteditable="true"])) {
+      cursor: text;
+    }
+
+    :global(:where(a[href], button, summary)),
+    :global(:where(a[href], button, summary) *) {
+      cursor: pointer;
+    }
+  }
+</style>

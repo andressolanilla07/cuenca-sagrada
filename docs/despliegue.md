@@ -42,6 +42,8 @@ No se activa sitemap, dominio personalizado, analítica, pagos ni nuevas integra
 
 Antes de modificar desde una copia local antigua, sincronizar sus archivos y su historia con la versión remota revisada. No volver a subir los commits antiguos que contenían datos privados en una prueba.
 
+La segunda iteración visual parte de un clon limpio de `origin/main` y se revisa en `feat/atmosfera-botanica`. El workflow de verificación se ejecuta al abrir un PR; `deploy-pages.yml` solo despliega al actualizar `main` o por ejecución manual. La vista previa local de la base publicada se obtiene con `DEPLOY_TARGET=github-pages npm run build` y `npm run preview`, abriendo `/cuenca-sagrada/`. Preparar o abrir el PR no actualiza por sí mismo la web publicada.
+
 ## Referencias oficiales
 
 - [Astro en GitHub Pages](https://docs.astro.build/en/guides/deploy/github/)

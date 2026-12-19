@@ -41,6 +41,8 @@ Las secciones sin datos se mantienen en la planificación. La interfaz pública 
 
 El refinamiento visual de la opción 2, Botánica contemporánea, se implementó y verificó localmente el 19 de diciembre de 2026. El encargo y sus criterios están en [opencode-refinamiento-visual.md](opencode-refinamiento-visual.md), y los resultados reales en [verificacion.md](verificacion.md).
 
+La segunda iteración de atmósfera botánica se desarrolla en `feat/atmosfera-botanica` desde el `main` publicado. Se centra en la jerarquía del bodegón y la integración del patrón; no cambia el contenido ni activa un despliegue desde la rama. Consultar [diseno-y-calidad.md](diseno-y-calidad.md) y [verificacion.md](verificacion.md).
+
 Conservar las cinco rutas independientes y el material disponible. La historia y el contenido final requieren revisión del negocio antes de definir la publicación pública.
 
 ## Fuera de la primera versión
